@@ -1951,28 +1951,10 @@ console.log('%c resume.db %c 7 tables · read-only — try SELECT name, year FRO
 (function(){
 'use strict';
 
-/* ================= ONE-TIME SETUP (~2 minutes) ======================
 
-   1) EMAIL DELIVERY — runs through Formspree (free, no server needed):
-      a. sign up at https://formspree.io (email or GitHub)
-      b. "+ New form" → name it "Portfolio" → it will receive messages
-         on the email you signed up with (use abubakardar608@gmail.com)
-      c. copy the form endpoint, it looks like "https://formspree.io/f/YOUR_FORM_ID"
-      d. paste it into FORMSPREE_URL below (replace YOUR_FORM_ID)
-
-   2) HUMAN CHECK — Cloudflare Turnstile (free):
-      a. dash.cloudflare.com → Turnstile → "Add site"
-      b. add this page's domain (e.g. yoursite.com) → widget mode: Managed
-      c. copy the SITE KEY (the PUBLIC key — not the secret key)
-         into CF_SITE below
-
-   Until step 1 is done, the form shows a clear setup hint instead of
-   failing silently. Until step 2, the test key lets the widget pass.
-====================================================================== */
-
-const FORMSPREE_URL = 'https://formspree.io/f/YOUR_FORM_ID';
-const CF_SITE       = '1x00000000000000000000AA';   /* Cloudflare test key — always passes until you replace it */
-const CF_TO         = 'abubakardar608@gmail.com';   /* shown in error messages as the direct fallback */
+const FORMSPREE_URL = 'https://formspree.io/f/mdegjvow';
+const CF_SITE       = '0x4AAAAAAGVcoZTuscBiSn-T';  
+const CF_TO         = 'abubakardar608@gmail.com';   
 
 const $     = s => document.querySelector(s);
 const form  = $('#c-form');
